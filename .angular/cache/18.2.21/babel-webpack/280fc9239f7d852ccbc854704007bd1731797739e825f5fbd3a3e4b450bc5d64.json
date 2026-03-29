@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const API_CONFIG = {\n  baseUrl: 'http://localhost:5000/api',\n  endpoints: {\n    auth: {\n      login: '/auth/login',\n      register: '/auth/register'\n    },\n    employees: '/employees',\n    leaveRequests: '/leaverequests'\n  }\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

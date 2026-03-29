@@ -1,0 +1,1 @@
+{"ast":null,"code":"export var UserRole = /*#__PURE__*/function (UserRole) {\n  UserRole[\"ADMIN\"] = \"ADMIN\";\n  UserRole[\"EMPLOYEE\"] = \"EMPLOYEE\";\n  return UserRole;\n}(UserRole || {});","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

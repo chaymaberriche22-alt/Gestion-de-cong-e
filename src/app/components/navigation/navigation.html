@@ -1,0 +1,77 @@
+<nav class="navbar" *ngIf="currentUser">
+  <div class="navbar-container">
+    <!-- Logo -->
+    <a [routerLink]="isAdmin ? '/dashboard' : '/leave-list'" class="navbar-brand">
+      <i class="fas fa-calendar-check"></i>
+      <span>Gestion Congés</span>
+    </a>
+
+    <!-- Menu desktop -->
+    <div class="navbar-menu desktop-menu">
+      <a *ngIf="isAdmin" routerLink="/dashboard" routerLinkActive="active" class="navbar-item">
+        <i class="fas fa-tachometer-alt"></i>
+        <span>Tableau de bord</span>
+      </a>
+      <a routerLink="/leave-request" routerLinkActive="active" class="navbar-item">
+        <span>Nouvelle demande</span>
+      </a>
+      <a routerLink="/leave-list" routerLinkActive="active" class="navbar-item">
+        <span>Liste des congés</span>
+      </a>
+      <a *ngIf="isAdmin" routerLink="/employees" routerLinkActive="active" class="navbar-item">
+        <i class="fas fa-users"></i>
+        <span>Employés</span>
+      </a>
+    </div>
+
+    <!-- User menu desktop -->
+    <div class="navbar-user desktop-menu">
+      <div class="user-info">
+        <i class="fas fa-user-circle"></i>
+        <span class="user-name">{{ userName }}</span>
+        <span class="user-role" [class.admin]="isAdmin">
+          {{ isAdmin ? 'Admin' : 'Employé' }}
+        </span>
+      </div>
+      <button class="btn-logout" (click)="logout()" title="Déconnexion">
+        <i class="fas fa-sign-out-alt"></i>
+      </button>
+    </div>
+
+    <!-- Bouton menu mobile -->
+    <button class="navbar-toggle" (click)="toggleMenu()" [class.active]="isMenuOpen">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </div>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" [class.open]="isMenuOpen">
+    <div class="mobile-user-info">
+      <i class="fas fa-user-circle"></i>
+      <div>
+        <div class="user-name">{{ userName }}</div>
+        <div class="user-role" [class.admin]="isAdmin">
+          {{ isAdmin ? 'Admin' : 'Employé' }}
+        </div>
+      </div>
+    </div>
+    <a *ngIf="isAdmin" routerLink="/dashboard" routerLinkActive="active" class="mobile-menu-item" (click)="closeMenu()">
+      <span>Tableau de bord</span>
+    </a>
+    <a routerLink="/leave-request" routerLinkActive="active" class="mobile-menu-item" (click)="closeMenu()">
+      <span>Nouvelle demande</span>
+    </a>
+    <a routerLink="/leave-list" routerLinkActive="active" class="mobile-menu-item" (click)="closeMenu()">
+      <span>Liste des congés</span>
+    </a>
+    <a *ngIf="isAdmin" routerLink="/employees" routerLinkActive="active" class="mobile-menu-item" (click)="closeMenu()">
+      <span>Employés</span>
+    </a>
+    <button class="mobile-menu-item btn-logout-mobile" (click)="logout()">
+      <i class="fas fa-sign-out-alt"></i>
+      <span>Déconnexion</span>
+    </button>
+  </div>
+</nav>

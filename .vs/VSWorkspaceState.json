@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\LeaveManagement.API\\Controllers",
+    "\\backend\\LeaveManagement.API\\Data",
+    "\\backend\\LeaveManagement.API\\DTOs",
+    "\\backend\\LeaveManagement.API\\Models",
+    "\\backend\\LeaveManagement.API\\Services",
+    "\\src"
+  ],
+  "SelectedNode": "\\backend\\LeaveManagement.API",
+  "PreviewInSolutionExplorer": false
+}

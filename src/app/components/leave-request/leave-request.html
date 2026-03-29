@@ -1,0 +1,144 @@
+<div class="leave-request-container">
+  <div class="form-header">
+    <h1>Nouvelle demande de congé</h1>
+    <p>Remplissez le formulaire ci-dessous pour soumettre une demande de congé</p>
+  </div>
+
+  <form [formGroup]="leaveRequestForm" (ngSubmit)="onSubmit()" class="leave-request-form">
+    <div class="form-grid">
+      <!-- Sélection de l'employé (Admin uniquement) -->
+      <div class="form-group" *ngIf="isAdmin">
+        <label for="employeeId">Employé *</label>
+        <select 
+          id="employeeId" 
+          formControlName="employeeId"
+          class="form-control"
+          [class.error]="leaveRequestForm.get('employeeId')?.invalid && leaveRequestForm.get('employeeId')?.touched">
+          <option value="">Sélectionner un employé</option>
+          <option 
+            *ngFor="let employee of employees$ | async" 
+            [value]="employee.id">
+            {{ employee.firstName }} {{ employee.lastName }} - {{ employee.department }}
+          </option>
+        </select>
+        <div 
+          class="error-message" 
+          *ngIf="leaveRequestForm.get('employeeId')?.invalid && leaveRequestForm.get('employeeId')?.touched">
+          Veuillez sélectionner un employé
+        </div>
+      </div>
+
+      <!-- Type de congé -->
+      <div class="form-group">
+        <label for="leaveType">Type de congé *</label>
+        <select 
+          id="leaveType" 
+          formControlName="leaveType"
+          class="form-control"
+          [class.error]="leaveRequestForm.get('leaveType')?.invalid && leaveRequestForm.get('leaveType')?.touched">
+          <option value="">Sélectionner un type de congé</option>
+          <option 
+            *ngFor="let type of leaveTypes" 
+            [value]="type">
+            {{ getLeaveTypeLabel(type) }}
+          </option>
+        </select>
+        <div 
+          class="error-message" 
+          *ngIf="leaveRequestForm.get('leaveType')?.invalid && leaveRequestForm.get('leaveType')?.touched">
+          Veuillez sélectionner un type de congé
+        </div>
+      </div>
+
+      <!-- Date de début -->
+      <div class="form-group">
+        <label for="startDate">Date de début *</label>
+        <input 
+          type="date" 
+          id="startDate" 
+          formControlName="startDate"
+          class="form-control"
+          [class.error]="leaveRequestForm.get('startDate')?.invalid && leaveRequestForm.get('startDate')?.touched">
+        <div 
+          class="error-message" 
+          *ngIf="leaveRequestForm.get('startDate')?.invalid && leaveRequestForm.get('startDate')?.touched">
+          Veuillez sélectionner une date de début
+        </div>
+      </div>
+
+      <!-- Date de fin -->
+      <div class="form-group">
+        <label for="endDate">Date de fin *</label>
+        <input 
+          type="date" 
+          id="endDate" 
+          formControlName="endDate"
+          class="form-control"
+          [class.error]="leaveRequestForm.get('endDate')?.invalid && leaveRequestForm.get('endDate')?.touched">
+        <div 
+          class="error-message" 
+          *ngIf="leaveRequestForm.get('endDate')?.invalid && leaveRequestForm.get('endDate')?.touched">
+          <span *ngIf="leaveRequestForm.get('endDate')?.errors?.['required']">
+            Veuillez sélectionner une date de fin
+          </span>
+          <span *ngIf="leaveRequestForm.get('endDate')?.errors?.['endDateBeforeStart']">
+            La date de fin doit être postérieure à la date de début
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calcul des jours -->
+    <div class="days-calculation" *ngIf="calculateDays() > 0">
+      <div class="calculation-card">
+        <i class="fas fa-calculator"></i>
+        <span>Nombre de jours demandés : <strong>{{ calculateDays() }}</strong></span>
+      </div>
+    </div>
+
+    <!-- Raison -->
+    <div class="form-group full-width">
+      <label for="reason">Raison du congé *</label>
+      <textarea 
+        id="reason" 
+        formControlName="reason"
+        class="form-control textarea"
+        rows="4"
+        placeholder="Décrivez la raison de votre demande de congé..."
+        [class.error]="leaveRequestForm.get('reason')?.invalid && leaveRequestForm.get('reason')?.touched">
+      </textarea>
+      <div class="character-count">
+        {{ leaveRequestForm.get('reason')?.value?.length || 0 }}/500 caractères
+      </div>
+      <div 
+        class="error-message" 
+        *ngIf="leaveRequestForm.get('reason')?.invalid && leaveRequestForm.get('reason')?.touched">
+        <span *ngIf="leaveRequestForm.get('reason')?.errors?.['required']">
+          Veuillez fournir une raison
+        </span>
+        <span *ngIf="leaveRequestForm.get('reason')?.errors?.['minlength']">
+          La raison doit contenir au moins 10 caractères
+        </span>
+      </div>
+    </div>
+
+    <!-- Boutons d'action -->
+    <div class="form-actions">
+      <button 
+        type="button" 
+        class="btn btn-secondary"
+        [routerLink]="isAdmin ? '/dashboard' : '/leave-list'">
+        <i class="fas fa-arrow-left"></i>
+        Annuler
+      </button>
+      <button 
+        type="submit" 
+        class="btn btn-primary"
+        [disabled]="leaveRequestForm.invalid || isSubmitting">
+        <i class="fas fa-paper-plane" *ngIf="!isSubmitting"></i>
+        <i class="fas fa-spinner fa-spin" *ngIf="isSubmitting"></i>
+        {{ isSubmitting ? 'Envoi en cours...' : 'Soumettre la demande' }}
+      </button>
+    </div>
+  </form>
+</div>

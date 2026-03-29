@@ -1,0 +1,43 @@
+<div class="home-container">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Système de Gestion des Congés</h1>
+      <p class="hero-subtitle">Simplifiez la gestion des congés de votre entreprise</p>
+      <div class="hero-buttons">
+        <a routerLink="/login" class="btn btn-primary">Se connecter</a>
+        <a routerLink="/register" class="btn btn-secondary">Créer un compte</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <i class="fas fa-calendar-alt"></i>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section">
+    <h2 class="section-title">Fonctionnalités</h2>
+    <div class="features-grid">
+      <div class="feature-card" *ngFor="let feature of features">
+        <div class="feature-icon">
+          <i [class]="feature.icon"></i>
+        </div>
+        <h3 class="feature-title">{{ feature.title }}</h3>
+        <p class="feature-description">{{ feature.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <h2>Prêt à commencer ?</h2>
+      <p>Créez un compte ou connectez-vous pour accéder à votre tableau de bord</p>
+      <div class="cta-buttons">
+        <a routerLink="/register" class="btn btn-primary btn-large">Créer un compte</a>
+        <a routerLink="/login" class="btn btn-secondary btn-large">Se connecter</a>
+      </div>
+    </div>
+  </section>
+</div>
+

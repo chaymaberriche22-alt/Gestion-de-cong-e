@@ -1,0 +1,456 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\dtos\\employeedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\dtos\\employeedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\dtos\\leaverequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\dtos\\leaverequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\leaverequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\leaverequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\ileaverequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\ileaverequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\dtos\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\dtos\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\leavemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\leavemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\asus2\\Microsoft.Common.CurrentVersion1.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|c:\\users\\asus2\\desktop\\projet_d\u0027integration\\leave-management-system\\backend\\leavemanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}|LeaveManagement.API\\LeaveManagement.API.csproj|solutionrelative:leavemanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Data\\ApplicationDbContextFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LeaveManagement.API\\Data\\ApplicationDbContextFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Program.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Program.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAkwKYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:47:23.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:47:08.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Models\\User.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Models\\User.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:53:47.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LeaveRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAgwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:23.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Models\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Models\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Models\\LeaveRequest.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Models\\LeaveRequest.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAA2wEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:53:53.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Models\\Employee.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Models\\Employee.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA/wDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:47:05.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\EmployeeDTOs.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\DTOs\\EmployeeDTOs.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\EmployeeDTOs.cs",
+              "RelativeToolTip": "LeaveManagement.API\\DTOs\\EmployeeDTOs.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:49:00.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAiwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:21.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:26.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:18.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:03.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LeaveRequestDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\LeaveRequestDTOs.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\DTOs\\LeaveRequestDTOs.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\LeaveRequestDTOs.cs",
+              "RelativeToolTip": "LeaveManagement.API\\DTOs\\LeaveRequestDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T13:18:17.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LeaveRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\LeaveRequestService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\LeaveRequestService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\LeaveRequestService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\LeaveRequestService.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAuwJYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:06:12.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:21:51.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ILeaveRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\ILeaveRequestService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\ILeaveRequestService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\ILeaveRequestService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\ILeaveRequestService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:05:47.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IDashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\IDashboardService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\IDashboardService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\IDashboardService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\IDashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:43:27.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAqwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:43:17.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\IAuthService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:21:54.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\DashboardService.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Services\\DashboardService.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Services\\DashboardService.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Services\\DashboardService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:21:47.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DashboardDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\DashboardDTOs.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\DTOs\\DashboardDTOs.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\DashboardDTOs.cs",
+              "RelativeToolTip": "LeaveManagement.API\\DTOs\\DashboardDTOs.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvyQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:51.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\AuthDTOs.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\DTOs\\AuthDTOs.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\DTOs\\AuthDTOs.cs",
+              "RelativeToolTip": "LeaveManagement.API\\DTOs\\AuthDTOs.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAxwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:57.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\appsettings.json",
+              "RelativeToolTip": "LeaveManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T16:49:17.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "LeaveManagement.API\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvxYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:14:26.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LeaveManagement.API.csproj",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\LeaveManagement.API.csproj",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\LeaveManagement.API.csproj",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\LeaveManagement.API.csproj",
+              "RelativeToolTip": "LeaveManagement.API\\LeaveManagement.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T14:11:05.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\appsettings.Development.json",
+              "RelativeToolTip": "LeaveManagement.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T10:47:38.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Microsoft.Common.CurrentVersion1.targets",
+              "DocumentMoniker": "C:\\Users\\asus2\\Microsoft.Common.CurrentVersion1.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Microsoft.Common.CurrentVersion1.targets",
+              "ToolTip": "C:\\Users\\asus2\\Microsoft.Common.CurrentVersion1.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Microsoft.Common.CurrentVersion1.targets",
+              "ViewState": "AgIAAOkUAAAAAAAAAAAIwPsUAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-01T15:47:43.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LeaveManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\asus2\\Desktop\\projet_d\u0027integration\\leave-management-system\\backend\\LeaveManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LeaveManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T12:06:23.822Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
